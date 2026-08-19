@@ -1,0 +1,6 @@
+{
+  "name": "Google Merchandise Store",
+  "description": "Data-driven redesign of the Google Merchandise Store featuring conversion-optimized discovery, fast quick-add, responsive mobile-first UX, streamlined checkout, and GA4 analytics readiness.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
