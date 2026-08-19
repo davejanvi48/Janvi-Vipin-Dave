@@ -33,12 +33,12 @@ export const subscribeToAnalytics = (callback: EventSubscriber) => {
 export const getAnalyticsConfig = (): AnalyticsConfig => {
   try {
     return {
-      ga4MeasurementId: localStorage.getItem(GA4_MEASUREMENT_ID_KEY) || '',
+      ga4MeasurementId: localStorage.getItem(GA4_MEASUREMENT_ID_KEY) || 'G-N0L7Z1LM71',
       gtmContainerId: localStorage.getItem(GTM_CONTAINER_ID_KEY) || '',
       debugMode: true,
     };
   } catch (e) {
-    return { ga4MeasurementId: '', gtmContainerId: '', debugMode: true };
+    return { ga4MeasurementId: 'G-N0L7Z1LM71', gtmContainerId: '', debugMode: true };
   }
 };
 
